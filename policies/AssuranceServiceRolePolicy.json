@@ -383,6 +383,8 @@
           "config:ListStoredQueries",
           "config:ListTagsForResource",
           "config:SelectResourceConfig",
+          "config:BatchGetResourceConfig",
+          "config:ListDiscoveredResources",
           "connect-campaigns:DescribeCampaign",
           "connect-campaigns:ListCampaigns",
           "connect:DescribeInstance",
@@ -1657,6 +1659,19 @@
         }
       },
       {
+        "Sid": "DenyApiGatewayKeys",
+        "Effect": "Deny",
+        "Action": [
+          "apigateway:GET"
+        ],
+        "Resource": [
+          "arn:aws:apigateway:*::/apikeys",
+          "arn:aws:apigateway:*::/apikeys/*",
+          "arn:aws:apigateway:*::/usageplans/*/keys",
+          "arn:aws:apigateway:*::/usageplans/*/keys/*"
+        ]
+      },
+      {
         "Sid": "OrganizationsRead",
         "Effect": "Allow",
         "Action": [
@@ -1747,7 +1762,7 @@
       }
     ]
   },
-  "VersionId": "v2",
+  "VersionId": "v4",
   "IsDefaultVersion": true,
-  "CreateDate": "2026-10-20T15:37:08+00:00"
+  "CreateDate": "2026-10-30T19:57:07+00:00"
 }
