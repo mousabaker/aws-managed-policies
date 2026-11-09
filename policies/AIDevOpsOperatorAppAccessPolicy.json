@@ -28,6 +28,7 @@
           "aidevops:GetAssetFile",
           "aidevops:GetAssociation",
           "aidevops:GetBacklogTask",
+          "aidevops:GetChat",
           "aidevops:GetKnowledgeItem",
           "aidevops:GetRecommendation",
           "aidevops:GetTrigger",
@@ -57,6 +58,7 @@
           "aidevops:UpdateAsset",
           "aidevops:UpdateAssetFile",
           "aidevops:UpdateBacklogTask",
+          "aidevops:UpdateChat",
           "aidevops:UpdateGoal",
           "aidevops:UpdateKnowledgeItem",
           "aidevops:UpdateRecommendation",
@@ -76,7 +78,11 @@
         "Sid": "AllowOperatorAccountActions",
         "Effect": "Allow",
         "Action": [
-          "aidevops:GetAccountUsage"
+          "aidevops:GetAccountUsage",
+          "aidevops:GetCatalogCapability",
+          "aidevops:ListCatalogCapabilities",
+          "aidevops:ListCatalogCapabilityFiles",
+          "aidevops:ListCatalogCapabilityTypes"
         ],
         "Resource": "*",
         "Condition": {
@@ -130,7 +136,7 @@
       }
     ]
   },
-  "VersionId": "v11",
+  "VersionId": "v12",
   "IsDefaultVersion": true,
-  "CreateDate": "2026-10-29T17:47:08+00:00"
+  "CreateDate": "2026-11-05T01:07:08+00:00"
 }

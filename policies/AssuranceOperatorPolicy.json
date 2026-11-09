@@ -22,7 +22,6 @@
           "assurance:DeleteFramework",
           "assurance:DeleteProject",
           "assurance:DisableFramework",
-          "assurance:DownloadEvidence",
           "assurance:EnableFramework",
           "assurance:GetAnnotation",
           "assurance:GetAssessment",
@@ -38,6 +37,7 @@
           "assurance:GetEvidenceContent",
           "assurance:GetFramework",
           "assurance:GetProject",
+          "assurance:GetResourceActivitiesQueryResults",
           "assurance:GetTask",
           "assurance:ListAssessmentAnnotations",
           "assurance:ListEvidenceAnnotations",
@@ -49,13 +49,13 @@
           "assurance:ListConnectionItems",
           "assurance:ListControls",
           "assurance:ListControlGroups",
+          "assurance:ListControlResources",
           "assurance:ListDiscoveredResources",
           "assurance:ListEnabledFrameworks",
           "assurance:ListEnvironmentConnections",
           "assurance:ListEvidence",
           "assurance:ListFrameworks",
           "assurance:ListProjects",
-          "assurance:ListResourcesForControl",
           "assurance:ListTagsForResource",
           "assurance:ListTaskHistory",
           "assurance:ListTasks",
@@ -64,15 +64,14 @@
           "assurance:PutEvidence",
           "assurance:StartAssessment",
           "assurance:StartAssessmentReportExport",
-          "assurance:StartResourceDiscovery",
+          "assurance:StartResourceActivitiesQuery",
           "assurance:UpdateComment",
           "assurance:UpdateControl",
           "assurance:UpdateControlGroup",
           "assurance:UpdateEvidence",
           "assurance:UpdateFramework",
           "assurance:UpdateProject",
-          "assurance:UpdateTask",
-          "assurance:UploadEvidence"
+          "assurance:UpdateTask"
         ],
         "Resource": [
           "arn:aws:assurance:*:*:environment/*"
@@ -89,7 +88,7 @@
       }
     ]
   },
-  "VersionId": "v1",
+  "VersionId": "v3",
   "IsDefaultVersion": true,
-  "CreateDate": "2026-10-21T15:17:07+00:00"
+  "CreateDate": "2026-11-06T16:37:07+00:00"
 }
