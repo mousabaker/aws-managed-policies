@@ -480,7 +480,7 @@
         }
       },
       {
-        "Sid": "ReadOperationsForServiceLinkedRecorder",
+        "Sid": "ReadOperationsForConfigurationRecorders",
         "Effect": "Allow",
         "Action": [
           "config:DescribeConfigurationRecorders"
@@ -490,10 +490,22 @@
         ],
         "Condition": {
           "StringEquals": {
-            "aws:ResourceAccount": "${aws:PrincipalAccount}",
-            "config:ConfigurationRecorderServicePrincipal": [
-              "telemetry-enablement.observabilityadmin.amazonaws.com"
-            ]
+            "aws:ResourceAccount": "${aws:PrincipalAccount}"
+          }
+        }
+      },
+      {
+        "Sid": "TelemetryOperationsForConfigurationRecorderLogs",
+        "Effect": "Allow",
+        "Action": [
+          "config:AllowVendedLogDeliveryForResource"
+        ],
+        "Resource": [
+          "arn:aws:config:*:*:configuration-recorder/*"
+        ],
+        "Condition": {
+          "StringEquals": {
+            "aws:ResourceAccount": "${aws:PrincipalAccount}"
           }
         }
       },
@@ -863,7 +875,7 @@
       }
     ]
   },
-  "VersionId": "v18",
+  "VersionId": "v19",
   "IsDefaultVersion": true,
-  "CreateDate": "2026-11-19T22:07:08+00:00"
+  "CreateDate": "2026-12-14T19:07:08+00:00"
 }

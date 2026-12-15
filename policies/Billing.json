@@ -87,6 +87,7 @@
           "invoicing:GetInvoicePDF",
           "invoicing:GetInvoiceUnit",
           "invoicing:GetInvoiceCorrection",
+          "invoicing:GetEinvoiceDocument",
           "invoicing:ListInvoiceSummaries",
           "invoicing:ListInvoiceUnits",
           "invoicing:ListProcurementPortals",
@@ -190,7 +191,7 @@
       }
     ]
   },
-  "VersionId": "v32",
+  "VersionId": "v33",
   "IsDefaultVersion": true,
-  "CreateDate": "2026-11-20T22:07:07+00:00"
+  "CreateDate": "2026-12-09T01:17:07+00:00"
 }
